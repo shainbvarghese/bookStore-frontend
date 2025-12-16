@@ -1,0 +1,1 @@
+export const serverURL="https://book-store-backend-0r7n.onrender.com"
